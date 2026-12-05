@@ -101,7 +101,7 @@
 <!-- TOYS:START -->
 | 장난감 | 어떤 거예요? | 받기 |
 |:---|:---|:---:|
-| [**AI-비서**](https://github.com/berryst41/toy-store/tree/main/AI-%EB%B9%84%EC%84%9C) <img src="https://img.shields.io/badge/new!-ffd43b?style=flat-square" alt="new!" height="16"> <img src="https://img.shields.io/badge/update-ff922b?style=flat-square" alt="update" height="16"> | 일정·할 일 관리 + 쿨메신저 할 일 + 무엇이든 질문을 한 곳에서 해 주는 AI 비서예요. 폰과 PC 모두에서 써요. | [**⬇️ 받기 v0.39.6**](https://github.com/berryst41/toy-store/raw/main/AI-%EB%B9%84%EC%84%9C/pc-%EC%9D%BC%EA%BE%BC.zip) |
+| [**AI-비서**](https://github.com/berryst41/toy-store/tree/main/AI-%EB%B9%84%EC%84%9C) <img src="https://img.shields.io/badge/new!-ffd43b?style=flat-square" alt="new!" height="16"> <img src="https://img.shields.io/badge/update-ff922b?style=flat-square" alt="update" height="16"> | 일정·할 일 관리 + 쿨메신저 할 일 + 무엇이든 질문을 한 곳에서 해 주는 AI 비서예요. 폰과 PC 모두에서 써요. | [**⬇️ 받기 v0.39.7**](https://github.com/berryst41/toy-store/raw/main/AI-%EB%B9%84%EC%84%9C/pc-%EC%9D%BC%EA%BE%BC.zip) |
 | [**ai**](https://github.com/berryst41/toy-store/tree/main/ai) |  |  |
 | [**클로드-공부-노트**](https://github.com/berryst41/toy-store/tree/main/%ED%81%B4%EB%A1%9C%EB%93%9C-%EA%B3%B5%EB%B6%80-%EB%85%B8%ED%8A%B8) | 인스타그램·블로그에서 본 클로드(Claude) 관련 글을 핵심만 정리해서 모아두는 개인 공부 노트예요. |  |
 | [**저장-정리-비서**](https://github.com/berryst41/toy-store/tree/main/%EC%A0%80%EC%9E%A5-%EC%A0%95%EB%A6%AC-%EB%B9%84%EC%84%9C) | 인스타그램에 저장해 둔 릴스·피드를 여러 개 골라서 AI가 읽고 맛집·레시피·여행·쇼핑으로 보기 좋게 정리해 줘요. |  |
@@ -118,8 +118,8 @@
 <!-- RECENT:START -->
 | 저장소 | 설명 | 마지막 업데이트 |
 |:---|:---|:---:|
-| [**toy-store**](https://github.com/berryst41/toy-store) <img src="https://img.shields.io/badge/new!-ffd43b?style=flat-square" alt="new!" height="16"> <img src="https://img.shields.io/badge/update-ff922b?style=flat-square" alt="update" height="16"> | 궁금한 건 일단 만들어 보는 장난감 가게 | 2026.12.05 |
-| [**school**](https://github.com/berryst41/school) | 교실에서 바로 쓰는 웹 도구들이에요. | 2026.12.05 |
+| [**school**](https://github.com/berryst41/school) <img src="https://img.shields.io/badge/update-ff922b?style=flat-square" alt="update" height="16"> | 교실에서 바로 쓰는 웹 도구들이에요. | 2026.12.05 |
+| [**toy-store**](https://github.com/berryst41/toy-store) <img src="https://img.shields.io/badge/new!-ffd43b?style=flat-square" alt="new!" height="16"> | 궁금한 건 일단 만들어 보는 장난감 가게 | 2026.12.05 |
 <!-- RECENT:END -->
 
 <br>
