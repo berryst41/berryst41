@@ -37,7 +37,7 @@
 <td align="center"><a href="https://berryst41.github.io/school/docs/github-guide.html"><b>📖&nbsp;보&#8288;기</b></a></td>
 </tr>
 <tr>
-<td>🧾 <a href="https://github.com/berryst41/school/tree/main/pumui"><b>품의작성 도우미</b></a> <img src="https://img.shields.io/badge/new!-ffd43b?style=flat-square" alt="new!" height="16"></td>
+<td>🧾 <a href="https://github.com/berryst41/school/tree/main/pumui"><b>품의작성 도우미</b></a></td>
 <td>쇼핑몰 장바구니를 읽어 에듀파인 품의 제목·본문·품목내역에 넣어요. 예산별 나눠 넣기·우리 학교 양식 고치기도 돼요 (크롬 확장 프로그램, 사용 영상 있음)</td>
 <td align="center"><a href="https://github.com/berryst41/school/raw/main/pumui/pumui-extension.zip"><b>⬇️&nbsp;받&#8288;기<br>v0.7.0</b></a></td>
 </tr>
@@ -66,6 +66,11 @@
 <td>📮 <a href="https://github.com/berryst41/school/tree/main/share"><b>자료 공유 사이트</b></a> <img src="https://img.shields.io/badge/update-ff922b?style=flat-square" alt="update" height="16"></td>
 <td>사진·영상·파일을 QR코드로 학생들이 업로드하고 다운로드할 수 있는 공간</td>
 <td align="center"><a href="https://berryst41.github.io/school/share/"><b>📂&nbsp;열&#8288;기</b></a></td>
+</tr>
+<tr>
+<td>🗳️ <a href="https://github.com/berryst41/school/tree/main/election"><b>내 한 표의 힘</b></a> <img src="https://img.shields.io/badge/new!-ffd43b?style=flat-square" alt="new!" height="16"></td>
+<td>전교 대의원 선거 전에 TV에 띄우는 사전교육 슬라이드. 좋은 리더·공약 살펴보기·헌법이 정한 선거 4원칙을 퀴즈로 배워요</td>
+<td align="center"><a href="https://berryst41.github.io/school/election/"><b>🗳️&nbsp;열&#8288;기</b></a></td>
 </tr>
 <tr>
 <td>🐵💣 <a href="https://github.com/berryst41/school/tree/main/bomb-monkey"><b>폭탄원숭이</b></a></td>
@@ -125,9 +130,9 @@
 <!-- RECENT:START -->
 | 저장소 | 설명 | 마지막 업데이트 |
 |:---|:---|:---:|
-| [**toy-store**](https://github.com/berryst41/toy-store) <img src="https://img.shields.io/badge/update-ff922b?style=flat-square" alt="update" height="16"> | 궁금한 건 일단 만들어 보는 장난감 가게 | 2026.12.16 |
+| [**school**](https://github.com/berryst41/school) <img src="https://img.shields.io/badge/update-ff922b?style=flat-square" alt="update" height="16"> | 교실에서 바로 쓰는 웹 도구들이에요. | 2026.12.17 |
+| [**toy-store**](https://github.com/berryst41/toy-store) | 궁금한 건 일단 만들어 보는 장난감 가게 | 2026.12.16 |
 | [**berryst41.github.io**](https://github.com/berryst41/berryst41.github.io) <img src="https://img.shields.io/badge/new!-ffd43b?style=flat-square" alt="new!" height="16"> |  | 2026.12.16 |
-| [**school**](https://github.com/berryst41/school) | 교실에서 바로 쓰는 웹 도구들이에요. | 2026.12.16 |
 <!-- RECENT:END -->
 
 <br>
