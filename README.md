@@ -52,7 +52,7 @@
 <td align="center"><a href="https://github.com/berryst41/school/raw/main/main-monitor/main-monitor.zip"><b>⬇️&nbsp;받&#8288;기<br>v1.4.2</b></a></td>
 </tr>
 <tr>
-<td>🤖 <a href="https://github.com/berryst41/school/tree/main/cool-ai"><b>쿨메신저 비서</b></a> <img src="https://img.shields.io/badge/update-ff922b?style=flat-square" alt="update" height="16"></td>
+<td>🤖 <a href="https://github.com/berryst41/school/tree/main/cool-ai"><b>쿨메신저 비서</b></a></td>
 <td>쿨메신저 쪽지를 AI가 할 일·적을 것·기억할 것으로 정리해 항상 위 작은 창에 보여 줘요 (윈도우 프로그램)</td>
 <td align="center"><a href="https://github.com/berryst41/school/raw/main/cool-ai/cool-ai.zip"><b>⬇️&nbsp;받&#8288;기<br>v0.2.10</b></a></td>
 </tr>
@@ -63,7 +63,7 @@
 <td align="center"><a href="https://berryst41.github.io/school/class/"><b>📚&nbsp;열&#8288;기</b></a></td>
 </tr>
 <tr>
-<td>📮 <a href="https://github.com/berryst41/school/tree/main/share"><b>자료 공유 사이트</b></a></td>
+<td>📮 <a href="https://github.com/berryst41/school/tree/main/share"><b>자료 공유 사이트</b></a> <img src="https://img.shields.io/badge/update-ff922b?style=flat-square" alt="update" height="16"></td>
 <td>사진·영상·파일을 QR코드로 학생들이 업로드하고 다운로드할 수 있는 공간</td>
 <td align="center"><a href="https://berryst41.github.io/school/share/"><b>📂&nbsp;열&#8288;기</b></a></td>
 </tr>
@@ -126,8 +126,8 @@
 | 저장소 | 설명 | 마지막 업데이트 |
 |:---|:---|:---:|
 | [**toy-store**](https://github.com/berryst41/toy-store) <img src="https://img.shields.io/badge/update-ff922b?style=flat-square" alt="update" height="16"> | 궁금한 건 일단 만들어 보는 장난감 가게 | 2026.12.16 |
-| [**berryst41.github.io**](https://github.com/berryst41/berryst41.github.io) <img src="https://img.shields.io/badge/new!-ffd43b?style=flat-square" alt="new!" height="16"> |  | 2026.12.14 |
-| [**school**](https://github.com/berryst41/school) | 교실에서 바로 쓰는 웹 도구들이에요. | 2026.12.09 |
+| [**berryst41.github.io**](https://github.com/berryst41/berryst41.github.io) <img src="https://img.shields.io/badge/new!-ffd43b?style=flat-square" alt="new!" height="16"> |  | 2026.12.16 |
+| [**school**](https://github.com/berryst41/school) | 교실에서 바로 쓰는 웹 도구들이에요. | 2026.12.16 |
 <!-- RECENT:END -->
 
 <br>
