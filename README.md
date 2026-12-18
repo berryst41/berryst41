@@ -68,7 +68,7 @@
 <td align="center"><a href="https://berryst41.github.io/school/share/"><b>📂&nbsp;열&#8288;기</b></a></td>
 </tr>
 <tr>
-<td>🗳️ <a href="https://github.com/berryst41/school/tree/main/election"><b>내 한 표의 힘</b></a> <img src="https://img.shields.io/badge/new!-ffd43b?style=flat-square" alt="new!" height="16"></td>
+<td>🗳️ <a href="https://github.com/berryst41/school/tree/main/election"><b>내 한 표의 힘</b></a></td>
 <td>전교 대의원 선거 전에 TV에 띄우는 사전교육 슬라이드. 좋은 리더·공약 살펴보기·헌법이 정한 선거 4원칙을 퀴즈로 배워요</td>
 <td align="center"><a href="https://berryst41.github.io/school/election/"><b>🗳️&nbsp;열&#8288;기</b></a></td>
 </tr>
@@ -96,6 +96,11 @@
 <td>👮 <a href="https://github.com/berryst41/school/tree/main/police-villain"><b>경찰과 악당 역할 뽑기</b></a></td>
 <td>경찰·시민·악당·의사 역할을 아이들에게 한 명씩 몰래 보여 주고, 다 나누면 놀이 타이머가 나와요</td>
 <td align="center"><a href="https://berryst41.github.io/school/police-villain/"><b>👮&nbsp;열&#8288;기</b></a></td>
+</tr>
+<tr>
+<td>🔐 <a href="https://github.com/berryst41/school/tree/main/secret-code"><b>비밀코드 대결</b></a> <img src="https://img.shields.io/badge/new!-ffd43b?style=flat-square" alt="new!" height="16"></td>
+<td>카드 단서로 알파벳 코드를 추리하는 데블스 플랜식 모둠 대결, 크롬북으로만 하고 TV에 실시간 순위가 나와요</td>
+<td align="center"><a href="https://berryst41.github.io/school/secret-code/"><b>🔐&nbsp;열&#8288;기</b></a></td>
 </tr>
 </table>
 <!-- TOOLS:END -->
@@ -130,9 +135,9 @@
 <!-- RECENT:START -->
 | 저장소 | 설명 | 마지막 업데이트 |
 |:---|:---|:---:|
-| [**toy-store**](https://github.com/berryst41/toy-store) <img src="https://img.shields.io/badge/update-ff922b?style=flat-square" alt="update" height="16"> | 궁금한 건 일단 만들어 보는 장난감 가게 | 2026.12.17 |
+| [**school**](https://github.com/berryst41/school) <img src="https://img.shields.io/badge/update-ff922b?style=flat-square" alt="update" height="16"> | 교실에서 바로 쓰는 웹 도구들이에요. | 2026.12.18 |
+| [**toy-store**](https://github.com/berryst41/toy-store) | 궁금한 건 일단 만들어 보는 장난감 가게 | 2026.12.17 |
 | [**berryst41.github.io**](https://github.com/berryst41/berryst41.github.io) <img src="https://img.shields.io/badge/new!-ffd43b?style=flat-square" alt="new!" height="16"> |  | 2026.12.17 |
-| [**school**](https://github.com/berryst41/school) | 교실에서 바로 쓰는 웹 도구들이에요. | 2026.12.17 |
 <!-- RECENT:END -->
 
 <br>
