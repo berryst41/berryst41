@@ -116,7 +116,8 @@
 <!-- TOYS:START -->
 | 장난감 | 어떤 거예요? | 받기 |
 |:---|:---|:---:|
-| [**AI딸기**](https://github.com/berryst41/toy-store/tree/main/AI%EB%94%B8%EA%B8%B0) <img src="https://img.shields.io/badge/new!-ffd43b?style=flat-square" alt="new!" height="16"> <img src="https://img.shields.io/badge/update-ff922b?style=flat-square" alt="update" height="16"> | 정리하고, 주문을 도와주고, 할 일을 챙겨 주는 AI 에이전트 앱이에요. (예약·예매는 하지 않아요) 모두 무료로 만들어요. |  |
+| [**오락실-MT-퀴즈**](https://github.com/berryst41/toy-store/tree/main/%EC%98%A4%EB%9D%BD%EC%8B%A4-MT-%ED%80%B4%EC%A6%88) <img src="https://img.shields.io/badge/new!-ffd43b?style=flat-square" alt="new!" height="16"> | 교사 게임 동아리 오락실 MT 레크리에이션용 퀴즈 발표 화면이에요. 큰 화면에 띄워 놓고 진행자가 버튼만 누르면 돼요. |  |
+| [**AI딸기**](https://github.com/berryst41/toy-store/tree/main/AI%EB%94%B8%EA%B8%B0) <img src="https://img.shields.io/badge/update-ff922b?style=flat-square" alt="update" height="16"> | 정리하고, 주문을 도와주고, 할 일을 챙겨 주는 AI 에이전트 앱이에요. (예약·예매는 하지 않아요) 모두 무료로 만들어요. |  |
 | [**딸기 피클**](https://github.com/berryst41/toy-store/tree/main/%EB%94%B8%EA%B8%B0%20%ED%94%BC%ED%81%B4) |  |  |
 | [**AI-비서**](https://github.com/berryst41/toy-store/tree/main/AI-%EB%B9%84%EC%84%9C) | 일정·할 일 관리 + 쿨메신저 할 일 + 무엇이든 질문을 한 곳에서 해 주는 AI 비서예요. 폰과 PC 모두에서 써요. | [**⬇️ 받기 v0.40.5**](https://github.com/berryst41/toy-store/raw/main/AI-%EB%B9%84%EC%84%9C/pc-%EC%9D%BC%EA%BE%BC.zip) |
 | [**ai**](https://github.com/berryst41/toy-store/tree/main/ai) |  |  |
@@ -135,9 +136,9 @@
 <!-- RECENT:START -->
 | 저장소 | 설명 | 마지막 업데이트 |
 |:---|:---|:---:|
-| [**school**](https://github.com/berryst41/school) <img src="https://img.shields.io/badge/update-ff922b?style=flat-square" alt="update" height="16"> | 교실에서 바로 쓰는 웹 도구들이에요. | 2026.12.18 |
-| [**toy-store**](https://github.com/berryst41/toy-store) | 궁금한 건 일단 만들어 보는 장난감 가게 | 2026.12.17 |
-| [**berryst41.github.io**](https://github.com/berryst41/berryst41.github.io) <img src="https://img.shields.io/badge/new!-ffd43b?style=flat-square" alt="new!" height="16"> |  | 2026.12.17 |
+| [**toy-store**](https://github.com/berryst41/toy-store) <img src="https://img.shields.io/badge/update-ff922b?style=flat-square" alt="update" height="16"> | 궁금한 건 일단 만들어 보는 장난감 가게 | 2026.12.18 |
+| [**berryst41.github.io**](https://github.com/berryst41/berryst41.github.io) <img src="https://img.shields.io/badge/new!-ffd43b?style=flat-square" alt="new!" height="16"> |  | 2026.12.18 |
+| [**school**](https://github.com/berryst41/school) | 교실에서 바로 쓰는 웹 도구들이에요. | 2026.12.18 |
 <!-- RECENT:END -->
 
 <br>
