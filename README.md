@@ -117,7 +117,7 @@
 | 장난감 | 어떤 거예요? | 받기 |
 |:---|:---|:---:|
 | [**오락실-MT-퀴즈**](https://github.com/berryst41/toy-store/tree/main/%EC%98%A4%EB%9D%BD%EC%8B%A4-MT-%ED%80%B4%EC%A6%88) <img src="https://img.shields.io/badge/new!-ffd43b?style=flat-square" alt="new!" height="16"> | 교사 게임 동아리 오락실 MT 레크리에이션용 퀴즈 발표 화면이에요. 큰 화면에 띄워 놓고 진행자가 버튼만 누르면 돼요. |  |
-| [**AI딸기**](https://github.com/berryst41/toy-store/tree/main/AI%EB%94%B8%EA%B8%B0) <img src="https://img.shields.io/badge/update-ff922b?style=flat-square" alt="update" height="16"> | 정리하고, 주문을 도와주고, 할 일을 챙겨 주는 AI 에이전트 앱이에요. (예약·예매는 하지 않아요) 모두 무료로 만들어요. |  |
+| [**AI딸기**](https://github.com/berryst41/toy-store/tree/main/AI%EB%94%B8%EA%B8%B0) <img src="https://img.shields.io/badge/update-ff922b?style=flat-square" alt="update" height="16"> | 정리하고, 주문을 도와주고, 할 일을 챙겨 주는 AI 에이전트 앱이에요. (예약·예매는 하지 않아요) 모두 무료로 만들어요. | [**⬇️ 받기**](https://github.com/berryst41/toy-store/raw/main/AI%EB%94%B8%EA%B8%B0/pc-%EC%9D%BC%EA%BE%BC.zip) |
 | [**딸기 피클**](https://github.com/berryst41/toy-store/tree/main/%EB%94%B8%EA%B8%B0%20%ED%94%BC%ED%81%B4) |  |  |
 | [**AI-비서**](https://github.com/berryst41/toy-store/tree/main/AI-%EB%B9%84%EC%84%9C) | 일정·할 일 관리 + 쿨메신저 할 일 + 무엇이든 질문을 한 곳에서 해 주는 AI 비서예요. 폰과 PC 모두에서 써요. | [**⬇️ 받기 v0.40.5**](https://github.com/berryst41/toy-store/raw/main/AI-%EB%B9%84%EC%84%9C/pc-%EC%9D%BC%EA%BE%BC.zip) |
 | [**ai**](https://github.com/berryst41/toy-store/tree/main/ai) |  |  |
